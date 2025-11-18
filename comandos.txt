@@ -1,5 +1,8 @@
 1.
 
+$ mkdir examenApellido
+$ mkdir  examenApellido/si  examenApellido/prog  examenApellido/bbdd
+
 2.
 
 3.
