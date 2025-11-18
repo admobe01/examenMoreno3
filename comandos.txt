@@ -5,7 +5,11 @@ $ mkdir  examenApellido/si  examenApellido/prog  examenApellido/bbdd
 
 2.
 
+$ touch ./prog/index.php
+
 3.
+
+
 
 4.
 
